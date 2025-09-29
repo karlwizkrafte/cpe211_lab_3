@@ -24,7 +24,7 @@ public class LAB3_GROUP2 extends JFrame {
     private JLabel statusLabel;
     private ArrayStackHandler stack;
 
-    private int FIXEDSTACKSIZE = 8;
+    private int FIXEDSTACKSIZE = 5;
 
     public LAB3_GROUP2() {
         stack = new ArrayStackHandler(FIXEDSTACKSIZE); 
